@@ -23,7 +23,9 @@ input sequences into 6 frames and then selects the correct frame based on highly
 
 
 In addition to checking target site mutations it also checks to see the sequencing coverage over each of the target sites.
-Coverage is of target sites is quantified with bedtools, and using a user defined bed.
+Coverage is of target sites is quantified with bedtools, and using a user defined bed. This pipeline is built in snakemake 
+and requires that anaconda is installed and in your path. For help installing anaconda or miniconda
+see this [tutorial](https://snakemake.readthedocs.io/en/v3.10.0/tutorial/welcome.html).
 
 ![workflow](https://github.com/NDHall/snakeAmpSeq/blob/master/resources/media/workflow.png)
 -----------------------------------------------
