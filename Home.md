@@ -25,7 +25,7 @@ input sequences into 6 frames and then selects the correct frame based on highly
 In addition to checking target site mutations it also checks to see the sequencing coverage over each of the target sites.
 Coverage is of target sites is quantified with bedtools, and using a user defined bed.
 
-![workflow](resources/media/workflow.png)
+![workflow](https://github.com/NDHall/snakeAmpSeq/blob/master/resources/media/workflow.png)
 -----------------------------------------------
 # Naming Conventions
 The python scripts included rely heavily on naming conventions. These can be modified 
